@@ -1,0 +1,35 @@
+.qdh-demo-notice {
+	position: sticky;
+	top: 0;
+	z-index: 1020;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-wrap: wrap;
+	gap: 0.25rem;
+	min-height: 30px;
+	padding: 0.4rem 1rem;
+	border-bottom: 1px solid var(--border-color, #dee2e6);
+	background: var(--surface-gray-2, #f8f9fa);
+	color: var(--text-color, #212529);
+	font-size: 0.75rem;
+	line-height: 1.4;
+	text-align: center;
+}
+
+.qdh-demo-notice a {
+	color: var(--primary, currentColor);
+	font-weight: 600;
+	text-decoration: underline;
+	text-underline-offset: 2px;
+}
+
+.qdh-demo-notice a:hover {
+	color: var(--primary-dark, var(--primary, currentColor));
+}
+
+.qdh-demo-notice a:focus-visible {
+	border-radius: 2px;
+	outline: 2px solid var(--primary, currentColor);
+	outline-offset: 2px;
+}

@@ -38,8 +38,8 @@ get_website_user_home_page = ["qdynamics_healthcare_demo_app.website.get_website
 # ------------------
 
 # include js, css files in header of desk.html
-# app_include_css = "/assets/qdynamics_healthcare_demo_app/css/qdynamics_healthcare_demo_app.css"
-# app_include_js = "/assets/qdynamics_healthcare_demo_app/js/qdynamics_healthcare_demo_app.js"
+app_include_css = ["/assets/qdynamics_healthcare_demo_app/css/demo_notice.css"]
+app_include_js = ["/assets/qdynamics_healthcare_demo_app/js/demo_notice.js"]
 
 # include js, css files in header of web template
 # web_include_css = "/assets/qdynamics_healthcare_demo_app/css/qdynamics_healthcare_demo_app.css"
