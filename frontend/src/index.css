@@ -4,6 +4,24 @@
 @tailwind components;
 @tailwind utilities;
 
+@keyframes demo-message-in-out {
+  0%,
+  100% {
+    opacity: 0;
+    transform: translateY(8px) scale(0.96);
+  }
+
+  15%,
+  82% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.demo-message-animation {
+  animation: demo-message-in-out 4s ease-in-out infinite;
+}
+
 @layer base {
   html {
     scroll-padding-top: 6rem;
@@ -22,6 +40,12 @@
       animation-iteration-count: 1 !important;
       transition-duration: 0.01ms !important;
       scroll-behavior: auto !important;
+    }
+
+    .demo-message-animation {
+      animation: none !important;
+      opacity: 1;
+      transform: none;
     }
   }
 }
